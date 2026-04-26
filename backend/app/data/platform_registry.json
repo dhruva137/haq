@@ -1,0 +1,40 @@
+{
+  "platforms": {
+    "zomato": {
+      "display_name": "Zomato",
+      "idrc_email": "grievance.redressal@zomato.com",
+      "applicable_laws": ["KA_ACT_2025", "RJ_ACT_2023", "SS_CODE_2020"],
+      "categories": ["delivery"]
+    },
+    "swiggy": {
+      "display_name": "Swiggy",
+      "idrc_email": "legal.grievance@swiggy.in",
+      "applicable_laws": ["KA_ACT_2025", "SS_CODE_2020"],
+      "categories": ["delivery"]
+    },
+    "uber": {
+      "display_name": "Uber",
+      "idrc_email": "india-grievance@uber.com",
+      "applicable_laws": ["KA_ACT_2025", "RJ_ACT_2023", "SS_CODE_2020"],
+      "categories": ["cab_hailing"]
+    },
+    "ola": {
+      "display_name": "Ola",
+      "idrc_email": "grievance@olacabs.com",
+      "applicable_laws": ["KA_ACT_2025", "SS_CODE_2020"],
+      "categories": ["cab_hailing"]
+    },
+    "urban_company": {
+      "display_name": "Urban Company",
+      "idrc_email": "legal@urbancompany.com",
+      "applicable_laws": ["KA_ACT_2025", "SS_CODE_2020"],
+      "categories": ["domestic_work", "beauty"]
+    },
+    "porter": {
+      "display_name": "Porter",
+      "idrc_email": "support@porter.in",
+      "applicable_laws": ["SS_CODE_2020"],
+      "categories": ["logistics"]
+    }
+  }
+}

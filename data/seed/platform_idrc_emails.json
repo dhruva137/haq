@@ -1,0 +1,26 @@
+{
+  "zomato": {
+    "idrc_email": "grievance@zomato.com",
+    "legal_notice_email": "legal@zomato.com",
+    "cc_labour_officer": "labour.bengaluru@kar.gov.in",
+    "idrc_address": "Zomato Ltd, Ground Floor, Tower D, Unitech Cyber Park, Gurgaon 122002"
+  },
+  "swiggy": {
+    "idrc_email": "worker.grievance@swiggy.in",
+    "legal_notice_email": "legal@swiggy.in",
+    "cc_labour_officer": "labour.bengaluru@kar.gov.in",
+    "idrc_address": "Bundl Technologies Pvt Ltd, 3rd Floor, Maruthi Infotech Centre, Bengaluru 560016"
+  },
+  "uber": {
+    "idrc_email": "india-worker-support@uber.com",
+    "legal_notice_email": "india-legal@uber.com",
+    "cc_labour_officer": "labour.bengaluru@kar.gov.in",
+    "idrc_address": "Uber India Systems Pvt Ltd, Tower G, Embassy Tech Village, Bengaluru 560103"
+  },
+  "ola": {
+    "idrc_email": "drivergrievance@olacabs.com",
+    "legal_notice_email": "legal@olacabs.com",
+    "cc_labour_officer": "labour.bengaluru@kar.gov.in",
+    "idrc_address": "ANI Technologies Pvt Ltd, Regent Insignia, 3rd Floor, Bengaluru 560034"
+  }
+}

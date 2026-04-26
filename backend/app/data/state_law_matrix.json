@@ -1,0 +1,34 @@
+{
+  "states": {
+    "KA": {
+      "name": "Karnataka",
+      "primary_law": "Karnataka Platform-Based Gig Workers (Social Security and Welfare) Act, 2025",
+      "escalation_body": "Karnataka Gig Workers Welfare Board",
+      "notice_period_days": 14
+    },
+    "RJ": {
+      "name": "Rajasthan",
+      "primary_law": "Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023",
+      "escalation_body": "Rajasthan Platform Based Gig Workers Social Security and Welfare Board",
+      "notice_period_days": 14
+    },
+    "BR": {
+      "name": "Bihar",
+      "primary_law": "Bihar Platform Workers (Social Security and Welfare) Act, 2025",
+      "escalation_body": "Bihar State Gig Workers Welfare Board",
+      "notice_period_days": 15
+    },
+    "TG": {
+      "name": "Telangana",
+      "primary_law": "Telangana Platform-Based Gig Workers Protection Draft Code, 2025",
+      "escalation_body": "Telangana Labour Department",
+      "notice_period_days": 14
+    },
+    "National": {
+      "name": "All India",
+      "primary_law": "Code on Social Security, 2020",
+      "escalation_body": "Ministry of Labour and Employment",
+      "notice_period_days": 30
+    }
+  }
+}

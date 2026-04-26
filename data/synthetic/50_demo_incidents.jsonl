@@ -1,0 +1,10 @@
+{"worker_id": "W001", "incident_type": "deactivation", "platform": "zomato", "description_raw": "Zomato block madidare, reason illa", "incident_date": "2025-01-15T10:00:00"}
+{"worker_id": "W002", "incident_type": "payment_deduction", "platform": "swiggy", "description_raw": "200 rupees minus madidare order ID 123", "incident_date": "2025-01-16T14:30:00"}
+{"worker_id": "W003", "incident_type": "working_hours_violation", "platform": "uber", "description_raw": "16 hours login madidare allow madalla", "incident_date": "2025-01-17T08:00:00"}
+{"worker_id": "W004", "incident_type": "deactivation", "platform": "ola", "description_raw": "Account suspended for high cancellation", "incident_date": "2025-01-18T12:00:00"}
+{"worker_id": "W005", "incident_type": "contract_change", "platform": "blinkit", "description_raw": "Pay per delivery reduced from 25 to 20", "incident_date": "2025-01-19T09:00:00"}
+{"worker_id": "W006", "incident_type": "deactivation", "platform": "zomato", "description_raw": "Fraudulent activity anta block madidare", "incident_date": "2025-01-20T11:00:00"}
+{"worker_id": "W007", "incident_type": "payment_deduction", "platform": "swiggy", "description_raw": "Customer complaint anta deduction madidare", "incident_date": "2025-01-21T15:00:00"}
+{"worker_id": "W008", "incident_type": "deactivation", "platform": "uber", "description_raw": "Low rating anta block madidare", "incident_date": "2025-01-22T13:00:00"}
+{"worker_id": "W009", "incident_type": "working_hours_violation", "platform": "ola", "description_raw": "Rest period illa 12 hours continuous work", "incident_date": "2025-01-23T07:00:00"}
+{"worker_id": "W010", "incident_type": "deactivation", "platform": "zomato", "description_raw": "Document mismatch anta block madidare", "incident_date": "2025-01-24T10:00:00"}

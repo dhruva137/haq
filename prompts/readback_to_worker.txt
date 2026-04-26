@@ -1,0 +1,4 @@
+# Read-back to Worker Prompt
+
+Summarize the grievance in simple terms and read it back to the worker for confirmation.
+"I have drafted a complaint stating that Swiggy fined you ₹500 on April 20th. Is this correct?"

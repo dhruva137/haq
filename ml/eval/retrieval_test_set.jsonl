@@ -1,0 +1,5 @@
+{"query": "worker deactivated without notice", "expected_sections": ["§16", "§22(4)"], "expected_source": "karnataka_act_2025"}
+{"query": "payment deduction without explanation", "expected_sections": ["§15", "§22(1)"], "expected_source": "karnataka_act_2025"}
+{"query": "14 days notice before termination", "expected_sections": ["§16"], "expected_source": "karnataka_act_2025"}
+{"query": "IDRC composition gig worker members", "expected_sections": ["§22(2)"], "expected_source": "karnataka_act_2025"}
+{"query": "penalty first contravention amount", "expected_sections": ["§17"], "expected_source": "karnataka_act_2025"}

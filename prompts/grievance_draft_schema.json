@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "properties": {
+    "worker_name": {"type": "string"},
+    "worker_id_platform": {"type": "string"},
+    "platform": {"type": "string"},
+    "incident_date": {"type": "string"},
+    "incident_description": {"type": "string"},
+    "notice_given_days": {"type": "integer"},
+    "act_sections_violated": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "section_number": {"type": "string"},
+          "section_title": {"type": "string"},
+          "section_text_excerpt": {"type": "string"},
+          "how_violated": {"type": "string"},
+          "confidence": {"type": "number"}
+        },
+        "required": ["section_number", "section_title", "how_violated"]
+      }
+    },
+    "relief_sought": {"type": "string"},
+    "penalty_applicable_inr": {"type": "integer"},
+    "draft_text_en": {"type": "string"},
+    "draft_text_kn": {"type": "string"},
+    "confidence_score": {"type": "number"}
+  },
+  "required": ["worker_name", "platform", "act_sections_violated", "draft_text_en", "confidence_score"]
+}

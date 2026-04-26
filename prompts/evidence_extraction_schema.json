@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "platform_detected": {"type": "string"},
+    "incident_type": {"type": "string", "enum": ["deactivation","payment_deduction","contract_change","other"]},
+    "worker_id": {"type": "string"},
+    "incident_timestamp": {"type": "string", "format": "datetime"},
+    "stated_reason": {"type": "string", "nullable": true},
+    "order_ids": {"type": "array", "items": {"type": "string"}},
+    "amount_mentioned_inr": {"type": "number", "nullable": true},
+    "notice_days_given": {"type": "integer"},
+    "raw_text_extracted": {"type": "string"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "language_detected": {"type": "string"}
+  },
+  "required": ["platform_detected","incident_type","confidence","raw_text_extracted"]
+}

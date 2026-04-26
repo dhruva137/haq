@@ -1,0 +1,57 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android
+.gradle/
+local.properties
+*.keystore
+*.jks
+*.properties
+build/
+
+# iOS
+.pbfilesimulator/
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
